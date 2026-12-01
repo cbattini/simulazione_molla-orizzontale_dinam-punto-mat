@@ -1,0 +1,1 @@
+Questa è una simulazione di un moto di una molla a cui è attaccato un punto materiale di massa m all'estremita soggetto a forza elastica e forza peso, trascurando l'attrito con l'aria.
